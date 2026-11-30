@@ -33,12 +33,12 @@ Every page uses the same example app, [Bookinfo](https://istio.io/latest/docs/ex
 
 ## Topics so far
 
-| Day | # | Topic | Reader  | 
-|---|---|---|
-| Day 1 | 70 | AWS IAM |  | 
-| Day 1 | 80 | AWS Directory Service | | 
-| Day 2 | 73 | IAM Policy Structure, Conditions & Evaluation Logic | | 
-| Day 2 | 74 | AWS Key Management Service (KMS) | | 
+| Day | # | Topic | Reader |
+|---|---|---|---|
+| Day 1 | 70 | AWS IAM | name |
+| Day 1 | 80 | AWS Directory Service | name |
+| Day 2 | 73 | IAM Policy Structure, Conditions & Evaluation Logic | name |
+| Day 2 | 74 | AWS Key Management Service (KMS) | name |
 
 The home page lists every concept in the syllabus. Topics without a page yet are marked **Planned**.
 
