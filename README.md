@@ -2,7 +2,7 @@
 
 Bilingual (မြန်မာ + English) study notes for the **AWS Certified Solutions Architect – Associate (SAA-C03)** exam, written as a small static website.
 
-**Live site:** `t https://chawchawkhin.github.io/cloud-study-log/`
+**Live site:** `https://chawchawkhin.github.io/cloud-study-log/`
 
 ---
 
