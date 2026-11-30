@@ -2,7 +2,7 @@
 
 Bilingual (မြန်မာ + English) study notes for the **AWS Certified Solutions Architect – Associate (SAA-C03)** exam, written as a small static website.
 
-**Live site:** `https://<your-username>.github.io/<repo-name>/`
+**Live site:** `t https://chawchawkhin.github.io/cloud-study-log/`
 
 ---
 
@@ -68,17 +68,6 @@ assets/fonts/                           Noto Sans Myanmar (bundled)
 ```
 
 The site is plain HTML and CSS with no build step. Each page is a single self-contained file.
-
-## View it locally
-
-Download or clone the repo and open `index.html` in a browser. No server or install is needed.
-
-## Hosting on GitHub Pages
-
-1. Push the files to a public repository, with `index.html` at the top level.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, then **main** and **/ (root)**, and click **Save**.
-4. The site will be live at `https://<your-username>.github.io/<repo-name>/` within a few minutes.
 
 ## Notes
 
