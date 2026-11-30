@@ -27,31 +27,18 @@ The notes are built to be read **together**:
 3. **Facilitator comments.** The facilitator adds extra context, real-world examples and exam tips during the discussion. Points that come up often are added back into the notes.
 4. **Practise with questions.** Each study day has a Q&A PDF of exam-style questions with a Burmese translation and explanation, grouped by topic.
 
-## Page structure
-
-Most pages follow the same pattern:
-
-| Part | What you'll find |
-|---|---|
-| **Concept** | The idea in Burmese and English, with numbered links [n] to AWS docs |
-| **Diagram** | A light diagram drawn with AWS Architecture Icons |
-| **Example: Bookinfo on AWS** | The same idea applied to one running example app |
-| **Watch out** | Common mistakes, with a ✗ Don't / ✓ Do diagram |
-| **Key takeaways** | Short points worth remembering |
-| **References** | AWS documentation used for the page, grouped by source |
-
 ### The running example: Bookinfo
 
 Every page uses the same example app, [Bookinfo](https://istio.io/latest/docs/examples/bookinfo/): a small online bookstore made of microservices (`productpage`, `details`, `reviews`, `ratings`). Using one app throughout makes it easier to see how IAM, KMS, Directory Service and other services fit together.
 
 ## Topics so far
 
-| Day | # | Topic |
+| Day | # | Topic | Reader  | 
 |---|---|---|
-| Day 1 | 70 | AWS IAM |
-| Day 1 | 80 | AWS Directory Service |
-| Day 2 | 73 | IAM Policy Structure, Conditions & Evaluation Logic |
-| Day 2 | 74 | AWS Key Management Service (KMS) |
+| Day 1 | 70 | AWS IAM |  | 
+| Day 1 | 80 | AWS Directory Service | | 
+| Day 2 | 73 | IAM Policy Structure, Conditions & Evaluation Logic | | 
+| Day 2 | 74 | AWS Key Management Service (KMS) | | 
 
 The home page lists every concept in the syllabus. Topics without a page yet are marked **Planned**.
 
