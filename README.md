@@ -41,20 +41,6 @@ Every page uses the same example app, [Bookinfo](https://istio.io/latest/docs/ex
 
 The home page lists every concept in the syllabus. Topics without a page yet are marked **Planned**.
 
-## Repository layout
-
-```
-index.html                              Home page: study days + all concepts
-70-aws-iam/index.html
-73-iam-policy-evaluation-logic/index.html
-74-aws-kms/index.html
-74-aws-kms/img/                         Console screenshots
-80-aws-directory-service/index.html
-assets/fonts/                           Noto Sans Myanmar (bundled)
-```
-
-The site is plain HTML and CSS with no build step. Each page is a single self-contained file.
-
 ## Notes
 
 - These are personal study notes, not official AWS material, and not affiliated with or endorsed by Amazon Web Services.
