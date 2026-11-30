@@ -25,7 +25,6 @@ The notes are built to be read **together**:
 1. **Take turns reading.** One participant reads a section aloud (a paragraph, a table or a diagram), then hands over to the next person.
 2. **Discuss as you go.** After each section, the group talks it through: what it means, where it shows up in real work, and how it might appear in an exam question.
 3. **Facilitator comments.** The facilitator adds extra context, real-world examples and exam tips during the discussion. Points that come up often are added back into the notes.
-4. **Practise with questions.** Each study day has a Q&A PDF of exam-style questions with a Burmese translation and explanation, grouped by topic.
 
 ### The running example: Bookinfo
 
